@@ -32,7 +32,7 @@ GildedRose-Refactoring-Kata/
 ```bash
 # Clone the repository
 git clone https://github.com/HichamZerzour/gilded-rose-refactor.git
-cd gildedRose-Refactoring-Kata
+cd gilded-rose-refactor
 
 # Restore dependencies
 dotnet restore
