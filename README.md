@@ -22,7 +22,7 @@ GildedRose-Refactoring-Kata/
 │       ├── SulfurasUpdater.cs
 │       ├── ConjuredItemUpdater.cs
 │       └── ItemUpdaterFactory.cs    # Routes items to the right updater
-└── GildedRoseKata.Tests/            # xUnit test suite
+└── GildedRoseTests/            # xUnit test suite
     └── GildedRoseTest.cs
     └── ApprovalTest.cs
 ```
